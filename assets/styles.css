@@ -1245,6 +1245,7 @@ code {
   .ledger tbody td {
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
     gap: 1px;
   }
 
@@ -1286,6 +1287,7 @@ code {
     background: transparent;
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
   }
 
   .ledger tfoot td::before {
