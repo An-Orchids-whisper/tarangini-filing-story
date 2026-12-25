@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tarangini Packaging — a company's story in its filings</title>
+    <meta
+      name="description"
+      content="Nine years of MCA filings for one company, turned into a one-minute story: what happened year by year, what the numbers did, and the errors hidden in the paperwork."
+    />
+    <meta name="theme-color" content="#FBF9F5" />
+    <meta property="og:title" content="Tarangini Packaging — a company's story in its filings" />
+    <meta property="og:description" content="Revenue, profit and the paperwork, read from 19 filings." />
+    <meta property="og:type" content="article" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317211F'/%3E%3Cpath d='M8 22V10h4.6c2.6 0 4 1.3 4 3.4 0 1.5-.8 2.6-2.2 3.1 1.7.4 2.7 1.6 2.7 3.3 0 2.2-1.6 3.6-4.3 3.6H8zm3-7.2h1.3c1 0 1.6-.5 1.6-1.4s-.6-1.4-1.6-1.4H11v2.8zm0 5h1.6c1.1 0 1.7-.5 1.7-1.5s-.6-1.5-1.7-1.5H11v3z' fill='%23F3EDE1'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script type="module" src="assets/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the story</a>
+
+    <header class="masthead">
+      <a class="mark" href="#top" aria-label="Back to the top">
+        <span class="mark-glyph" aria-hidden="true"></span>
+        <span class="mark-text">Filing&nbsp;story</span>
+      </a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#story">Story</a>
+        <a href="#numbers">Numbers</a>
+        <a href="#notes">Data notes</a>
+        <a href="#filings">Filings</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="shell">
+        <div class="banner" data-banner hidden role="status"></div>
+        <div class="fixture" data-fixture hidden role="status"></div>
+      </div>
+
+      <section class="hero" id="top">
+        <div class="shell">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-eyebrow>MCA filings · 2016 to 2025 · 18 documents · a one-minute read</span>
+          </p>
+          <h1 data-company>Tarangini Packaging Private Limited</h1>
+          <p class="lede" data-lede>Loading the filings…</p>
+          <div class="stats" data-stats aria-label="Key figures"></div>
+          <p class="peak" data-peak></p>
+          <p class="disclaimer" data-note></p>
+        </div>
+      </section>
+
+      <section class="section" id="story" data-story-section>
+        <div class="shell">
+          <div class="section-head">
+            <h2><span class="section-num">01</span> The story</h2>
+            <p class="section-sub">Nine years, in the order they happened. Every claim carries the filing it came from.</p>
+          </div>
+          <div class="chapters" data-chapters></div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="numbers" data-numbers-section>
+        <div class="shell">
+          <div class="section-head">
+            <h2><span class="section-num">02</span> The numbers</h2>
+            <p class="section-sub">
+              Revenue above, profit below, every figure converted to ₹ lakh so the years can be compared. Tap or hover a year for the
+              figure as it was filed.
+            </p>
+          </div>
+          <div class="chart-card">
+            <div class="chart-holder" data-chart></div>
+            <div class="tooltip" id="tooltip" hidden role="tooltip"></div>
+            <ul class="legend" data-chart-legend>
+              <li><span class="swatch swatch-bar" aria-hidden="true"></span>Revenue</li>
+              <li><span class="swatch swatch-profit" aria-hidden="true"></span>Profit</li>
+              <li><span class="swatch swatch-loss" aria-hidden="true"></span>Loss</li>
+              <li><span class="swatch swatch-ghost" aria-hidden="true"></span>No accounts filed</li>
+              <li class="legend-note">† unit corrected &nbsp; ‡ revised filing</li>
+            </ul>
+          </div>
+          <p class="chart-caption">
+            Bars are drawn from the normalised figures. The two years that needed a judgement call are marked, and the reasoning is in
+            <a href="#notes">data notes</a>.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="notes" data-notes-section>
+        <div class="shell">
+          <div class="section-head">
+            <h2><span class="section-num">03</span> Data notes</h2>
+            <p class="section-sub">
+              Seven notes on this file: the things that cannot be taken at face value, the gaps, and exactly what this page did about
+              each one. A reader who disagrees can see every step.
+            </p>
+          </div>
+          <div class="issues" data-issues></div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="filings" data-filings-section>
+        <div class="shell">
+          <div class="section-head">
+            <h2><span class="section-num">04</span> Every filing</h2>
+            <p class="section-sub">The year-by-year accounts, then everything else in the file. Figures are the normalised ones; the raw figure and its unit are on each row.</p>
+          </div>
+
+          <div class="table-wrap" data-table-wrap>
+            <table class="ledger">
+              <caption class="visually-hidden">Accounts filings by financial year</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Year</th>
+                  <th scope="col">Revenue</th>
+                  <th scope="col">Profit</th>
+                  <th scope="col">Margin</th>
+                  <th scope="col">Filed</th>
+                  <th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody data-table-body></tbody>
+              <tfoot data-table-foot></tfoot>
+            </table>
+          </div>
+          <p class="empty-inline" data-table-empty hidden>No accounts filings in this file.</p>
+
+          <div class="events-block">
+            <h3 class="sub-head">The rest of the paperwork</h3>
+            <p class="section-sub">Incorporation, shares, loans and board changes, in date order.</p>
+            <ol class="events" data-events></ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="state" data-empty hidden></section>
+      <section class="state" data-fatal hidden></section>
+    </main>
+
+    <footer class="footer">
+      <div class="shell footer-inner">
+        <div>
+          <p class="footer-title">About this page</p>
+          <p>
+            Built from <a href="https://careers.filesure.in/public/data/filings.json" rel="noopener">the sample filings file</a> published
+            with the FileSure take-home, read on 25 December 2026. Every company, director and figure in it is fictional.
+          </p>
+          <p>
+            Units are normalised to ₹ lakh before anything is compared. Duplicates are matched on id, form, date and figures. The revised
+            filing wins for its year. A year that falls under a quarter of both neighbours and then rebounds more than tenfold is treated
+            as a wrong unit label, corrected, and marked.
+          </p>
+        </div>
+        <div>
+          <p class="footer-title">Built with</p>
+          <p>Plain HTML, CSS and JavaScript. No framework, no build step, no tracking, no cookies. The data is a snapshot served with the page, so it works offline and on a slow phone.</p>
+          <p><a href="https://github.com/An-Orchids-whisper/tarangini-filing-story" rel="noopener" data-repo>Source on GitHub</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <noscript>
+      <div class="shell"><p class="banner">This page reads the filings file in your browser to build the charts. Turn JavaScript on to see the numbers; the story text above still stands.</p></div>
+    </noscript>
+  </body>
+</html>
