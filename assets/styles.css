@@ -834,8 +834,6 @@ code {
 }
 
 .ledger thead th {
-  position: sticky;
-  top: 60px;
   background: var(--card);
   font-size: 10.5px;
   letter-spacing: 0.1em;
